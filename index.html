@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML training</title>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>PROFESSIONAL</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#procedures"></a> Eljárások</li>
+        <li><a href="#certifications"></a> Minősítések</li>
+        <li><a href="#companies"></a> Cégek listája</li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <aside>
+      <img src="./images/profilepic.jpeg" alt="profilepic">
+    </aside>
+    <article>
+      <h3>Roland Szilágyi</h3>
+      <p>Röntgenbiztos AWI csőhegesztő</p>
+    </article>
+    <button>RÉSZLETEK</button>
+  </main>
+  <article>
+    <h3>KONTAKT</h3>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Kapcsolat felvételi űrlap</legend>
+        <div>
+          <label for="name">Neved:
+            <input type="text" id="name" name="fullname" placeholder="Írd be a neved" required>
+          </label>
+        </div>
+        <div>
+          <label for="email">Email címed:
+            <input type="email" id="email" name="email" placeholder="johhny@bravo.com" required>
+          </label>
+        </div>
+        <div>
+          <label for="phone">Telefonszámod:
+            <input type="tel" id="phone" name="phonenumber" placeholder="Add meg a telefonszámod" pattern="[0-9]{2}-[0-9]{3}-[0-9]{2}-[0-9]{2}" title="Formátum: 76-269-61-83" required>
+          </label>
+        </div>
+        <fieldset>
+          <legend>Elmúltam már 18 éves:</legend>
+            <div>
+              <input type="radio" id="igen" name="age" value="yes" required>
+              <label for="igen">Igen</label>
+            </div>
+            <div>
+              <input type="radio" id="nem" name="age" value="no">
+              <label for="nem">Nem</label>
+            </div>
+        </fieldset>
+        <input type="submit" value="Beküldés">
+      </fieldset>
+    </form>
+  </article>
+</body>
+</html>
